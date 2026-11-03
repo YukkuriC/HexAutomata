@@ -7,7 +7,7 @@ open = partial(open, encoding='utf-8')
 if 'paths':
     ROOT_RESOURCES = '../common/src/main/resources'
     ROOT_FABRIC = '../fabric/src/main/resources'
-    ROOT_FORGE = '../neoforge/src/main/resources'
+    ROOT_FORGE = '../forge/src/main/resources'
 
     # assets
     ROOT_ASSETS = f'{ROOT_RESOURCES}/assets/hexautomata'
