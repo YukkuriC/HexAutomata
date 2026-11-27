@@ -31,6 +31,7 @@ object CommonHelpers {
 
     @JvmStatic
     fun compareAndTriggerTargeted(mob: Entity, newTarget: Entity?) {
+        if (mob.tickCount <= 1) return // to prevent killed before spawned
         if (checkNewTarget(mob, newTarget) || newTarget !is ServerPlayer) return
         if (mob.type.`is`(HATags.Entity.IGNORE_TARGETING)) return
         CommonEventsHandler.trigger(BuiltinEventMarker.TARGETED, newTarget, IHAEvent.Simple(mob))
