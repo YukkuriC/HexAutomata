@@ -33,5 +33,7 @@
     "java": "*",
     "hexcasting": ">=0"
   },
-  "suggests": {}
+  "suggests": {
+    "kubejs": "*"
+  }
 }
